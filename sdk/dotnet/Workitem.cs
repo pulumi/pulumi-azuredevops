@@ -197,6 +197,7 @@ namespace Pulumi.AzureDevOps
         /// Specifies a list with Custom Fields for the Work Item.
         /// </summary>
         [Output("customFields")]
+        [Obsolete(@"This property is deprecated and will be removed in a future release. Please use ""AdditionalFieldsJson"" argument instead.")]
         public Output<ImmutableDictionary<string, string>?> CustomFields { get; private set; } = null!;
 
         /// <summary>

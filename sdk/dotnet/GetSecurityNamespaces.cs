@@ -49,18 +49,17 @@ namespace Pulumi.AzureDevOps
         /// {
         ///     var all = AzureDevOps.GetSecurityNamespaces.Invoke();
         /// 
-        ///     var projectNamespace = .Where(ns =&gt; ns.Name == "Project").Select(ns =&gt; 
-        ///     {
+        ///     var projectNamespace = .Where(ns =&gt; {
+        ///         return ns.Name == "Project";
+        ///     }).Select(ns =&gt; {
         ///         return ns;
         ///     }).ToList()[0];
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["projectPermissions"] = .ToDictionary(item =&gt; {
-        ///             var action = item.Value;
+        ///         ["projectPermissions"] = .ToDictionary(action =&gt; {
         ///             return action.Name;
-        ///         }, item =&gt; {
-        ///             var action = item.Value;
+        ///         }, action =&gt; {
         ///             return 
         ///             {
         ///                 { "displayName", action.DisplayName },
@@ -146,18 +145,17 @@ namespace Pulumi.AzureDevOps
         /// {
         ///     var all = AzureDevOps.GetSecurityNamespaces.Invoke();
         /// 
-        ///     var projectNamespace = .Where(ns =&gt; ns.Name == "Project").Select(ns =&gt; 
-        ///     {
+        ///     var projectNamespace = .Where(ns =&gt; {
+        ///         return ns.Name == "Project";
+        ///     }).Select(ns =&gt; {
         ///         return ns;
         ///     }).ToList()[0];
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["projectPermissions"] = .ToDictionary(item =&gt; {
-        ///             var action = item.Value;
+        ///         ["projectPermissions"] = .ToDictionary(action =&gt; {
         ///             return action.Name;
-        ///         }, item =&gt; {
-        ///             var action = item.Value;
+        ///         }, action =&gt; {
         ///             return 
         ///             {
         ///                 { "displayName", action.DisplayName },
@@ -243,18 +241,17 @@ namespace Pulumi.AzureDevOps
         /// {
         ///     var all = AzureDevOps.GetSecurityNamespaces.Invoke();
         /// 
-        ///     var projectNamespace = .Where(ns =&gt; ns.Name == "Project").Select(ns =&gt; 
-        ///     {
+        ///     var projectNamespace = .Where(ns =&gt; {
+        ///         return ns.Name == "Project";
+        ///     }).Select(ns =&gt; {
         ///         return ns;
         ///     }).ToList()[0];
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["projectPermissions"] = .ToDictionary(item =&gt; {
-        ///             var action = item.Value;
+        ///         ["projectPermissions"] = .ToDictionary(action =&gt; {
         ///             return action.Name;
-        ///         }, item =&gt; {
-        ///             var action = item.Value;
+        ///         }, action =&gt; {
         ///             return 
         ///             {
         ///                 { "displayName", action.DisplayName },

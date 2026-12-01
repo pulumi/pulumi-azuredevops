@@ -157,6 +157,7 @@ namespace Pulumi.AzureDevOps
         /// The maximum number of teams to return. Defaults to `100`. This property is deprecated and will be removed in the feature
         /// </summary>
         [Input("top")]
+        [Obsolete(@"This property is deprecated and will be removed in the feature")]
         public int? Top { get; set; }
 
         public GetTeamArgs()
@@ -183,6 +184,7 @@ namespace Pulumi.AzureDevOps
         /// The maximum number of teams to return. Defaults to `100`. This property is deprecated and will be removed in the feature
         /// </summary>
         [Input("top")]
+        [Obsolete(@"This property is deprecated and will be removed in the feature")]
         public Input<int>? Top { get; set; }
 
         public GetTeamInvokeArgs()
@@ -217,6 +219,7 @@ namespace Pulumi.AzureDevOps
         public readonly ImmutableArray<string> Members;
         public readonly string Name;
         public readonly string ProjectId;
+        [Obsolete(@"This property is deprecated and will be removed in the feature")]
         public readonly int? Top;
 
         [OutputConstructor]
@@ -244,7 +247,9 @@ namespace Pulumi.AzureDevOps
             Members = members;
             Name = name;
             ProjectId = projectId;
+#pragma warning disable CS0618
             Top = top;
+#pragma warning restore CS0618
         }
     }
 }
