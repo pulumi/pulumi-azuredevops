@@ -85,6 +85,7 @@ namespace Pulumi.AzureDevOps
         /// &gt; **NOTE:** Exactly one authentication method must be configured. Provide either `Email` + `ApiToken` (recommended) or `Username` + `Password` (deprecated).
         /// </summary>
         [Output("password")]
+        [Obsolete(@"Bitbucket Cloud has deprecated app password (username and password) authentication. Use `Email` and `ApiToken` instead.")]
         public Output<string?> Password { get; private set; } = null!;
 
         /// <summary>
@@ -103,6 +104,7 @@ namespace Pulumi.AzureDevOps
         /// Bitbucket account username. Used together with `Password` to authenticate using an app password. **Deprecated**: Bitbucket Cloud has deprecated app password (username and password) authentication. Use `Email` and `ApiToken` instead.
         /// </summary>
         [Output("username")]
+        [Obsolete(@"Bitbucket Cloud has deprecated app password (username and password) authentication. Use `Email` and `ApiToken` instead.")]
         public Output<string?> Username { get; private set; } = null!;
 
 
@@ -219,6 +221,7 @@ namespace Pulumi.AzureDevOps
         /// Bitbucket account username. Used together with `Password` to authenticate using an app password. **Deprecated**: Bitbucket Cloud has deprecated app password (username and password) authentication. Use `Email` and `ApiToken` instead.
         /// </summary>
         [Input("username")]
+        [Obsolete(@"Bitbucket Cloud has deprecated app password (username and password) authentication. Use `Email` and `ApiToken` instead.")]
         public Input<string>? Username { get; set; }
 
         public ServiceEndpointBitBucketArgs()
@@ -300,6 +303,7 @@ namespace Pulumi.AzureDevOps
         /// Bitbucket account username. Used together with `Password` to authenticate using an app password. **Deprecated**: Bitbucket Cloud has deprecated app password (username and password) authentication. Use `Email` and `ApiToken` instead.
         /// </summary>
         [Input("username")]
+        [Obsolete(@"Bitbucket Cloud has deprecated app password (username and password) authentication. Use `Email` and `ApiToken` instead.")]
         public Input<string>? Username { get; set; }
 
         public ServiceEndpointBitBucketState()

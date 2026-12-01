@@ -12,7 +12,7 @@ The Azure DevOps provider is available as a package in all Pulumi languages:
 * JavaScript/TypeScript: [`@pulumi/azuredevops`](https://www.npmjs.com/package/@pulumi/azuredevops)
 * Python: [`pulumi-azuredevops`](https://pypi.org/project/pulumi-azuredevops/)
 * Go: [`github.com/pulumi/pulumi-azuredevops/sdk/v3/go/azuredevops`](https://github.com/pulumi/pulumi-azuredevops)
-* .NET: [`Pulumi.Azuredevops`](https://www.nuget.org/packages/Pulumi.Azuredevops)
+* .NET: [`Pulumi.AzureDevOps`](https://www.nuget.org/packages/Pulumi.AzureDevOps)
 * Java: [`com.pulumi/azuredevops`](https://central.sonatype.com/artifact/com.pulumi/azuredevops)
 
 ## Overview

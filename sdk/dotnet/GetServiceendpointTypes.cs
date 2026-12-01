@@ -48,15 +48,16 @@ namespace Pulumi.AzureDevOps
         /// {
         ///     var all = AzureDevOps.GetServiceendpointTypes.Invoke();
         /// 
-        ///     var gitTypes = .Where(type =&gt; Std.Regexall.Invoke(new()
-        ///     {
-        ///         Pattern = "git",
-        ///         String = Std.Lower.Invoke(new()
+        ///     var gitTypes = .Where(type =&gt; {
+        ///         return Std.Regexall.Invoke(new()
         ///         {
-        ///             Input = type.Name,
-        ///         }).Result,
-        ///     }).Result.Length &gt; 0).Select(type =&gt; 
-        ///     {
+        ///             Pattern = "git",
+        ///             String = Std.Lower.Invoke(new()
+        ///             {
+        ///                 Input = type.Name,
+        ///             }).Result,
+        ///         }).Result.Length &gt; 0;
+        ///     }).Select(type =&gt; {
         ///         return type;
         ///     }).ToList();
         /// 
@@ -111,15 +112,16 @@ namespace Pulumi.AzureDevOps
         /// {
         ///     var all = AzureDevOps.GetServiceendpointTypes.Invoke();
         /// 
-        ///     var gitTypes = .Where(type =&gt; Std.Regexall.Invoke(new()
-        ///     {
-        ///         Pattern = "git",
-        ///         String = Std.Lower.Invoke(new()
+        ///     var gitTypes = .Where(type =&gt; {
+        ///         return Std.Regexall.Invoke(new()
         ///         {
-        ///             Input = type.Name,
-        ///         }).Result,
-        ///     }).Result.Length &gt; 0).Select(type =&gt; 
-        ///     {
+        ///             Pattern = "git",
+        ///             String = Std.Lower.Invoke(new()
+        ///             {
+        ///                 Input = type.Name,
+        ///             }).Result,
+        ///         }).Result.Length &gt; 0;
+        ///     }).Select(type =&gt; {
         ///         return type;
         ///     }).ToList();
         /// 
@@ -174,15 +176,16 @@ namespace Pulumi.AzureDevOps
         /// {
         ///     var all = AzureDevOps.GetServiceendpointTypes.Invoke();
         /// 
-        ///     var gitTypes = .Where(type =&gt; Std.Regexall.Invoke(new()
-        ///     {
-        ///         Pattern = "git",
-        ///         String = Std.Lower.Invoke(new()
+        ///     var gitTypes = .Where(type =&gt; {
+        ///         return Std.Regexall.Invoke(new()
         ///         {
-        ///             Input = type.Name,
-        ///         }).Result,
-        ///     }).Result.Length &gt; 0).Select(type =&gt; 
-        ///     {
+        ///             Pattern = "git",
+        ///             String = Std.Lower.Invoke(new()
+        ///             {
+        ///                 Input = type.Name,
+        ///             }).Result,
+        ///         }).Result.Length &gt; 0;
+        ///     }).Select(type =&gt; {
         ///         return type;
         ///     }).ToList();
         /// 
