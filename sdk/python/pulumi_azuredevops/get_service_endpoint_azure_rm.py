@@ -312,8 +312,8 @@ def get_service_endpoint_azure_rm(project_id: Optional[_builtins.str] = None,
         workload_identity_federation_issuer=pulumi.get(__ret__, 'workload_identity_federation_issuer'),
         workload_identity_federation_subject=pulumi.get(__ret__, 'workload_identity_federation_subject'))
 def get_service_endpoint_azure_rm_output(project_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                         service_endpoint_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                         service_endpoint_name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                         service_endpoint_id: pulumi.Input[Optional[_builtins.str]] = None,
+                                         service_endpoint_name: pulumi.Input[Optional[_builtins.str]] = None,
                                          opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetServiceEndpointAzureRMResult]:
     """
     Use this data source to access information about an existing AzureRM service Endpoint.

@@ -174,8 +174,8 @@ def get_iteration(fetch_children: Optional[_builtins.bool] = None,
         name=pulumi.get(__ret__, 'name'),
         path=pulumi.get(__ret__, 'path'),
         project_id=pulumi.get(__ret__, 'project_id'))
-def get_iteration_output(fetch_children: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
-                         path: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_iteration_output(fetch_children: pulumi.Input[Optional[_builtins.bool]] = None,
+                         path: pulumi.Input[Optional[_builtins.str]] = None,
                          project_id: pulumi.Input[Optional[_builtins.str]] = None,
                          opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetIterationResult]:
     """

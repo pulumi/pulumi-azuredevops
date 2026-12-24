@@ -94,12 +94,13 @@ def get_teams(project_id: Optional[_builtins.str] = None,
     ```python
     import pulumi
     import pulumi_azuredevops as azuredevops
+    import typing
 
     example = azuredevops.get_teams()
-    pulumi.export("projectId", [__item.project_id for __item in example.teams])
-    pulumi.export("name", [__item.name for __item in example.teams])
-    pulumi.export("allAdministrators", [__item.administrators for __item in example.teams])
-    pulumi.export("administrators", [__item.members for __item in example.teams])
+    pulumi.export("projectId", [__item.project_id for __item in typing.cast(typing.Iterable, example.teams)])
+    pulumi.export("name", [__item.name for __item in typing.cast(typing.Iterable, example.teams)])
+    pulumi.export("allAdministrators", [__item.administrators for __item in typing.cast(typing.Iterable, example.teams)])
+    pulumi.export("administrators", [__item.members for __item in typing.cast(typing.Iterable, example.teams)])
     ```
 
     ## Relevant Links
@@ -125,8 +126,8 @@ def get_teams(project_id: Optional[_builtins.str] = None,
         project_id=pulumi.get(__ret__, 'project_id'),
         teams=pulumi.get(__ret__, 'teams'),
         top=pulumi.get(__ret__, 'top'))
-def get_teams_output(project_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                     top: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
+def get_teams_output(project_id: pulumi.Input[Optional[_builtins.str]] = None,
+                     top: pulumi.Input[Optional[_builtins.int]] = None,
                      opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetTeamsResult]:
     """
     Use this data source to access information about existing Teams in a Project or globally within an Azure DevOps organization
@@ -136,12 +137,13 @@ def get_teams_output(project_id: pulumi.Input[Optional[Optional[_builtins.str]]]
     ```python
     import pulumi
     import pulumi_azuredevops as azuredevops
+    import typing
 
     example = azuredevops.get_teams()
-    pulumi.export("projectId", [__item.project_id for __item in example.teams])
-    pulumi.export("name", [__item.name for __item in example.teams])
-    pulumi.export("allAdministrators", [__item.administrators for __item in example.teams])
-    pulumi.export("administrators", [__item.members for __item in example.teams])
+    pulumi.export("projectId", [__item.project_id for __item in typing.cast(typing.Iterable, example.teams)])
+    pulumi.export("name", [__item.name for __item in typing.cast(typing.Iterable, example.teams)])
+    pulumi.export("allAdministrators", [__item.administrators for __item in typing.cast(typing.Iterable, example.teams)])
+    pulumi.export("administrators", [__item.members for __item in typing.cast(typing.Iterable, example.teams)])
     ```
 
     ## Relevant Links

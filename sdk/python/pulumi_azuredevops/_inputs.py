@@ -7801,7 +7801,7 @@ class WorkitemtrackingprocessWorkitemtypePageSectionGroupControlArgs:
 
 
 class GetUsersFeaturesArgsDict(TypedDict):
-    concurrent_workers: NotRequired[_builtins.int]
+    concurrent_workers: NotRequired[pulumi.Input[Optional[_builtins.int]]]
     """
     Number of workers to process user data concurrently.
 
@@ -7811,9 +7811,9 @@ class GetUsersFeaturesArgsDict(TypedDict):
 @pulumi.input_type
 class GetUsersFeaturesArgs:
     def __init__(__self__, *,
-                 concurrent_workers: Optional[_builtins.int] = None):
+                 concurrent_workers: pulumi.Input[Optional[_builtins.int]] = None):
         """
-        :param _builtins.int concurrent_workers: Number of workers to process user data concurrently.
+        :param pulumi.Input[_builtins.int] concurrent_workers: Number of workers to process user data concurrently.
                
                > **Note** Setting `concurrent_workers` to a value greater than 1 can greatly decrease the time it takes to read the data source.
         """
@@ -7822,7 +7822,7 @@ class GetUsersFeaturesArgs:
 
     @_builtins.property
     @pulumi.getter(name="concurrentWorkers")
-    def concurrent_workers(self) -> Optional[_builtins.int]:
+    def concurrent_workers(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
         Number of workers to process user data concurrently.
 
@@ -7831,7 +7831,7 @@ class GetUsersFeaturesArgs:
         return pulumi.get(self, "concurrent_workers")
 
     @concurrent_workers.setter
-    def concurrent_workers(self, value: Optional[_builtins.int]):
+    def concurrent_workers(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "concurrent_workers", value)
 
 

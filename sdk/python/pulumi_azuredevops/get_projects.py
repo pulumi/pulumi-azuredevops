@@ -97,13 +97,14 @@ def get_projects(name: Optional[_builtins.str] = None,
     ```python
     import pulumi
     import pulumi_azuredevops as azuredevops
+    import typing
 
     example = azuredevops.get_projects(name="Example Project",
         state="wellFormed")
-    pulumi.export("projectId", [__item.project_id for __item in example.projects])
-    pulumi.export("name", [__item.name for __item in example.projects])
-    pulumi.export("projectUrl", [__item.project_url for __item in example.projects])
-    pulumi.export("state", [__item.state for __item in example.projects])
+    pulumi.export("projectId", [__item.project_id for __item in typing.cast(typing.Iterable, example.projects)])
+    pulumi.export("name", [__item.name for __item in typing.cast(typing.Iterable, example.projects)])
+    pulumi.export("projectUrl", [__item.project_url for __item in typing.cast(typing.Iterable, example.projects)])
+    pulumi.export("state", [__item.state for __item in typing.cast(typing.Iterable, example.projects)])
     ```
 
     ## Relevant Links
@@ -127,8 +128,8 @@ def get_projects(name: Optional[_builtins.str] = None,
         name=pulumi.get(__ret__, 'name'),
         projects=pulumi.get(__ret__, 'projects'),
         state=pulumi.get(__ret__, 'state'))
-def get_projects_output(name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                        state: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_projects_output(name: pulumi.Input[Optional[_builtins.str]] = None,
+                        state: pulumi.Input[Optional[_builtins.str]] = None,
                         opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetProjectsResult]:
     """
     Use this data source to access information about existing Projects within Azure DevOps.
@@ -138,13 +139,14 @@ def get_projects_output(name: pulumi.Input[Optional[Optional[_builtins.str]]] = 
     ```python
     import pulumi
     import pulumi_azuredevops as azuredevops
+    import typing
 
     example = azuredevops.get_projects(name="Example Project",
         state="wellFormed")
-    pulumi.export("projectId", [__item.project_id for __item in example.projects])
-    pulumi.export("name", [__item.name for __item in example.projects])
-    pulumi.export("projectUrl", [__item.project_url for __item in example.projects])
-    pulumi.export("state", [__item.state for __item in example.projects])
+    pulumi.export("projectId", [__item.project_id for __item in typing.cast(typing.Iterable, example.projects)])
+    pulumi.export("name", [__item.name for __item in typing.cast(typing.Iterable, example.projects)])
+    pulumi.export("projectUrl", [__item.project_url for __item in typing.cast(typing.Iterable, example.projects)])
+    pulumi.export("state", [__item.state for __item in typing.cast(typing.Iterable, example.projects)])
     ```
 
     ## Relevant Links

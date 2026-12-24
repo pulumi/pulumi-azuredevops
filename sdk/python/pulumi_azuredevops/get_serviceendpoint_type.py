@@ -223,7 +223,7 @@ def get_serviceendpoint_type(authorization_scheme: Optional[_builtins.str] = Non
         name=pulumi.get(__ret__, 'name'),
         parameters=pulumi.get(__ret__, 'parameters'),
         ui_contribution_id=pulumi.get(__ret__, 'ui_contribution_id'))
-def get_serviceendpoint_type_output(authorization_scheme: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_serviceendpoint_type_output(authorization_scheme: pulumi.Input[Optional[_builtins.str]] = None,
                                     name: pulumi.Input[Optional[_builtins.str]] = None,
                                     opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetServiceendpointTypeResult]:
     """
