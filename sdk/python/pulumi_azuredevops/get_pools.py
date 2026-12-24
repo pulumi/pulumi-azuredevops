@@ -71,12 +71,13 @@ def get_pools(opts: Optional[pulumi.InvokeOptions] = None) -> AwaitableGetPoolsR
     ```python
     import pulumi
     import pulumi_azuredevops as azuredevops
+    import typing
 
     example = azuredevops.get_pools()
-    pulumi.export("agentPoolName", [__item.name for __item in example.agent_pools])
-    pulumi.export("autoProvision", [__item.auto_provision for __item in example.agent_pools])
-    pulumi.export("autoUpdate", [__item.auto_update for __item in example.agent_pools])
-    pulumi.export("poolType", [__item.pool_type for __item in example.agent_pools])
+    pulumi.export("agentPoolName", [__item.name for __item in typing.cast(typing.Iterable, example.agent_pools)])
+    pulumi.export("autoProvision", [__item.auto_provision for __item in typing.cast(typing.Iterable, example.agent_pools)])
+    pulumi.export("autoUpdate", [__item.auto_update for __item in typing.cast(typing.Iterable, example.agent_pools)])
+    pulumi.export("poolType", [__item.pool_type for __item in typing.cast(typing.Iterable, example.agent_pools)])
     ```
 
     ## Relevant Links
@@ -99,12 +100,13 @@ def get_pools_output(opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOut
     ```python
     import pulumi
     import pulumi_azuredevops as azuredevops
+    import typing
 
     example = azuredevops.get_pools()
-    pulumi.export("agentPoolName", [__item.name for __item in example.agent_pools])
-    pulumi.export("autoProvision", [__item.auto_provision for __item in example.agent_pools])
-    pulumi.export("autoUpdate", [__item.auto_update for __item in example.agent_pools])
-    pulumi.export("poolType", [__item.pool_type for __item in example.agent_pools])
+    pulumi.export("agentPoolName", [__item.name for __item in typing.cast(typing.Iterable, example.agent_pools)])
+    pulumi.export("autoProvision", [__item.auto_provision for __item in typing.cast(typing.Iterable, example.agent_pools)])
+    pulumi.export("autoUpdate", [__item.auto_update for __item in typing.cast(typing.Iterable, example.agent_pools)])
+    pulumi.export("poolType", [__item.pool_type for __item in typing.cast(typing.Iterable, example.agent_pools)])
     ```
 
     ## Relevant Links

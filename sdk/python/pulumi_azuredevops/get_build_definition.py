@@ -273,7 +273,7 @@ def get_build_definition(name: Optional[_builtins.str] = None,
         variable_groups=pulumi.get(__ret__, 'variable_groups'),
         variables=pulumi.get(__ret__, 'variables'))
 def get_build_definition_output(name: pulumi.Input[Optional[_builtins.str]] = None,
-                                path: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                path: pulumi.Input[Optional[_builtins.str]] = None,
                                 project_id: pulumi.Input[Optional[_builtins.str]] = None,
                                 opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetBuildDefinitionResult]:
     """
